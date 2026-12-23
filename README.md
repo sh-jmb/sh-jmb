@@ -42,12 +42,15 @@ Site feito com HTML, CSS, JavaScript e Bootstrap 5.3, publicado no GitHub Pages.
 - Segurança (Content Security Policy) e tudo hospedado no próprio site, inclusive as fontes
 
 **[Chunkfire](https://sh-jmb.github.io/chunkfire.html)** · *em desenvolvimento (alpha)*<br>
-FPS voxel em que dois times disputam uma maleta num cenário totalmente destrutível. Feito em Unity 6 com C#.
+FPS voxel em que dois times disputam uma maleta num cenário totalmente destrutível. Feito em Unity 6 com C#. Ainda não disponível para download.
+
+**[PoloKit](https://sh-jmb.github.io/polokit.html)** · *em testes no laboratório*<br>
+Aplicativo de manutenção para PCs com Windows 10 e 11 LTSC: mostra o que está com problema e corrige com um botão. Feito com C#, WPF e .NET 10. Ainda não disponível para download.
 
 Os próximos projetos de software e protótipos de jogos vão aparecer aqui.
 
 ### 📈 Próximos passos
 
-- [ ] 🔄 Publicar meu primeiro projeto de software *(em andamento)*
+- [ ] 🔄 Publicar meu primeiro projeto de software: [PoloKit](https://sh-jmb.github.io/polokit.html) *(em andamento)*
 - [ ] 🔄 Desenvolver um protótipo de jogo: [Chunkfire](https://sh-jmb.github.io/chunkfire.html) *(em andamento)*
 - [ ] 🔄 Montar uma galeria das minhas texturas e mapas *(em andamento)*
