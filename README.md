@@ -41,10 +41,13 @@ Site feito com HTML, CSS, JavaScript e Bootstrap 5.3, publicado no GitHub Pages.
 - Páginas de formação e objetivo, e uma galeria para as minhas criações no VRChat
 - Segurança (Content Security Policy) e tudo hospedado no próprio site, inclusive as fontes
 
+**[Chunkfire](https://sh-jmb.github.io/chunkfire.html)** · *em desenvolvimento (alpha)*<br>
+FPS voxel em que dois times disputam uma maleta num cenário totalmente destrutível. Feito em Unity 6 com C#.
+
 Os próximos projetos de software e protótipos de jogos vão aparecer aqui.
 
 ### 📈 Próximos passos
 
 - [ ] 🔄 Publicar meu primeiro projeto de software *(em andamento)*
-- [ ] 🔄 Desenvolver um protótipo de jogo *(em andamento)*
+- [ ] 🔄 Desenvolver um protótipo de jogo: [Chunkfire](https://sh-jmb.github.io/chunkfire.html) *(em andamento)*
 - [ ] Montar uma galeria das minhas texturas e mapas
