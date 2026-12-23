@@ -50,4 +50,4 @@ Os próximos projetos de software e protótipos de jogos vão aparecer aqui.
 
 - [ ] 🔄 Publicar meu primeiro projeto de software *(em andamento)*
 - [ ] 🔄 Desenvolver um protótipo de jogo: [Chunkfire](https://sh-jmb.github.io/chunkfire.html) *(em andamento)*
-- [ ] Montar uma galeria das minhas texturas e mapas
+- [ ] 🔄 Montar uma galeria das minhas texturas e mapas *(em andamento)*
